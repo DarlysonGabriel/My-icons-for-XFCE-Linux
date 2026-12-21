@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" version="1.1" color="#d0d6de" style="color:#d0d6de">
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#d9e0e7; } .ColorScheme-Highlight { color:#778d95; } .ColorScheme-NeutralText { color:#ba9065; } .ColorScheme-PositiveText { color:#748a76; } .ColorScheme-NegativeText { color:#a27b74; }</style>
+  </defs>
+  <path class="ColorScheme-Text" d="m4.998 6h1v3h-1.996v3h1.996v1h-1.996v3h1.996v2c0 1.333 2 1.333 2 0v-13c0.00294-0.6669-0.5895-1.019-1-1h-2c-1.338 0-1.338 2-5e-5 2zm4.004 1v2h9v8h-6v-2h-3v2h1v2h10v-12zm-4 3h0.9961v1h-0.9961zm5 0v4h1v-4zm2 0v4h1v-4zm2 0v4h1v-4zm2 0v4h1v-4zm-11 4h0.9961v1h-0.9961z" fill="currentColor"/>
+</svg>
