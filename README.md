@@ -9,12 +9,12 @@ Cada tema é mantido em uma branch própria:
 | **Gruvbox Mono — Compatibility Fix** | [`gruvbox-mono-compat-fix`](https://github.com/DarlysonGabriel/My-icons-for-XFCE-Linux/tree/gruvbox-mono-compat-fix) | Repacotagem e correção de compatibilidade de um tema Gruvbox Mono existente. |
 | **macOS Black Gruvbox** | [`macos-black-gruvbox`](https://github.com/DarlysonGabriel/My-icons-for-XFCE-Linux/tree/macos-black-gruvbox) | Variante escura derivada do Gruvbox Mono, com símbolos prateados e estética inspirada no macOS. |
 
-## Publicação dos pacotes
+## Organização
 
-As branches já contêm a documentação, os créditos e as instruções de instalação. Os arquivos ZIP de distribuição ainda precisam ser adicionados à raiz de suas respectivas branches:
+Os arquivos dos temas são mantidos em pastas expandidas nas respectivas branches, não como arquivos ZIP:
 
-- `gruvbox-mono-icon-theme-fixed.zip`
-- `macOS-Black-Gruvbox.zip`
+- `gruvbox-mono-icon-theme-main/` na branch `gruvbox-mono-compat-fix`.
+- `macOS-Black-Gruvbox/` na branch `macos-black-gruvbox`.
 
 Consulte o README de cada branch para conhecer a origem, as alterações, as licenças e os passos de instalação.
 
