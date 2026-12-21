@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" version="1" color="#d0d6de" style="color:#d0d6de">
+  <rect transform="matrix(0,-1,-1,0,0,0)" x="-45" y="-44" width="40" height="40" rx="20" ry="20" fill="#101419" opacity=".2" stroke="#343b45" stroke-opacity="0.80" stroke-width="2"/>
+  <rect transform="matrix(0,-1,-1,0,0,0)" x="-44" y="-44" width="40" height="40" rx="20" ry="20" fill="#d9e0e7"/>
+  <circle cx="24" cy="24" r="12" fill="#9da2a7"/>
+  <circle transform="scale(1,-1)" cx="24" cy="-25" r="9" fill="#979ca1" opacity=".5"/>
+  <circle transform="scale(1,-1)" cx="24" cy="-24" r="9" fill="#a7adb2"/>
+  <circle cx="24" cy="25" r="6" fill="#979ca1" opacity=".3"/>
+  <circle cx="24" cy="24" r="6" fill="#a48b9c"/>
+</svg>

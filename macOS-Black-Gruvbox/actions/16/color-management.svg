@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" version="1.1" color="#d0d6de" style="color:#d0d6de">
+  <defs>
+    <linearGradient id="linearGradient4202" x1="1" x2="8" y1="8" y2="1" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a27b74" offset="0"/>
+      <stop stop-color="#87665f" offset=".313"/>
+      <stop stop-color="#a7adb2" offset=".563"/>
+      <stop stop-color="#778d95" offset=".75"/>
+      <stop stop-color="#87999e" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4204" x1="1" x2="8" y1="8" y2="15" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#907d91" offset="0"/>
+      <stop stop-color="#a48b9c" offset=".313"/>
+      <stop stop-color="#87665f" offset=".563"/>
+      <stop stop-color="#a27b74" offset=".75"/>
+      <stop stop-color="#a27b74" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4206" x1="15" x2="8" y1="8" y2="1" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7c866b" offset="0"/>
+      <stop stop-color="#969b75" offset=".313"/>
+      <stop stop-color="#879982" offset=".563"/>
+      <stop stop-color="#748a76" offset=".75"/>
+      <stop stop-color="#778d95" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4208" x1="15" x2="8" y1="8" y2="15" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7c866b" offset="0"/>
+      <stop stop-color="#969b75" offset=".313"/>
+      <stop stop-color="#c0a978" offset=".563"/>
+      <stop stop-color="#ba9065" offset=".75"/>
+      <stop stop-color="#87665f" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(15,8,8)">
+    <path d="m8 1v7h7a7 7 0 0 0-7-7z" fill="url(#linearGradient4206)"/>
+    <path d="m8 1a7 7 0 0 0-7 7h7z" fill="url(#linearGradient4202)"/>
+    <path d="m8 8v7a7 7 0 0 0 7-7z" fill="url(#linearGradient4208)"/>
+    <path d="m1 8a7 7 0 0 0 7 7v-7z" fill="url(#linearGradient4204)"/>
+  </g>
+  <g opacity=".7">
+    <path d="m8 1v7h7a7 7 0 0 0-7-7z" fill="url(#linearGradient4206)"/>
+    <path d="m8 1a7 7 0 0 0-7 7h7z" fill="url(#linearGradient4202)"/>
+    <path d="m8 8v7a7 7 0 0 0 7-7z" fill="url(#linearGradient4208)"/>
+    <path d="m1 8a7 7 0 0 0 7 7v-7z" fill="url(#linearGradient4204)"/>
+  </g>
+  <g transform="rotate(45,8,8)" opacity=".35">
+    <path d="m8 1v7h7a7 7 0 0 0-7-7z" fill="url(#linearGradient4206)"/>
+    <path d="m8 1a7 7 0 0 0-7 7h7z" fill="url(#linearGradient4202)"/>
+    <path d="m8 8v7a7 7 0 0 0 7-7z" fill="url(#linearGradient4208)"/>
+    <path d="m1 8a7 7 0 0 0 7 7v-7z" fill="url(#linearGradient4204)"/>
+  </g>
+  <g transform="rotate(60,8,8)" opacity=".3">
+    <path d="m8 1v7h7a7 7 0 0 0-7-7z" fill="url(#linearGradient4206)"/>
+    <path d="m8 1a7 7 0 0 0-7 7h7z" fill="url(#linearGradient4202)"/>
+    <path d="m8 8v7a7 7 0 0 0 7-7z" fill="url(#linearGradient4208)"/>
+    <path d="m1 8a7 7 0 0 0 7 7v-7z" fill="url(#linearGradient4204)"/>
+  </g>
+</svg>
