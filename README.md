@@ -22,19 +22,23 @@ Partes do processo de adaptação deste tema foram realizadas com auxílio de in
 
 A assistência de IA não representa autoria dos desenhos originais. Os créditos, licenças e direitos dos trabalhos que compõem a base continuam pertencendo aos respectivos autores e projetos de origem.
 
+## Estrutura
+
+Os arquivos do tema são mantidos expandidos nesta branch, dentro da pasta **`macOS-Black-Gruvbox/`**. O repositório não depende de um ZIP para acessar os ícones.
+
 ## Instalação
 
-O pacote de distribuição desta branch é **`macOS-Black-Gruvbox.zip`**. Depois que o arquivo ZIP estiver adicionado à raiz desta branch, instale com:
+Clone esta branch:
 
 ```bash
+git clone --depth 1 --branch macos-black-gruvbox https://github.com/DarlysonGabriel/My-icons-for-XFCE-Linux.git
+cd My-icons-for-XFCE-Linux
 mkdir -p ~/.local/share/icons
-unzip macOS-Black-Gruvbox.zip -d ~/.local/share/icons/
+cp -a macOS-Black-Gruvbox ~/.local/share/icons/
 gtk-update-icon-cache -f -t ~/.local/share/icons/macOS-Black-Gruvbox
 ```
 
 Depois, selecione **macOS Black Gruvbox** nas configurações de aparência/ícones do XFCE.
-
-> **Estado da publicação:** a documentação desta branch está preparada, mas o arquivo ZIP ainda precisa ser enviado para a raiz da branch para que o tema fique disponível diretamente pelo GitHub.
 
 ## Base, créditos e licença
 
