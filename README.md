@@ -16,19 +16,23 @@ O Gruvbox Mono é uma variante monocromática do **Gruvbox Plus**, originalmente
 
 Essas correções buscam evitar erros de carregamento de ícones, incluindo falhas do GDK Pixbuf/GTK ao tentar abrir arquivos SVG inválidos gerados por uma extração incorreta de links.
 
+## Estrutura
+
+Os arquivos do tema são mantidos expandidos nesta branch, dentro da pasta **`gruvbox-mono-icon-theme-main/`**. O repositório não depende de um ZIP para acessar os ícones.
+
 ## Instalação
 
-O pacote de distribuição desta branch é **`gruvbox-mono-icon-theme-fixed.zip`**. Depois que o arquivo ZIP estiver adicionado à raiz desta branch, instale com:
+Clone esta branch:
 
 ```bash
+git clone --depth 1 --branch gruvbox-mono-compat-fix https://github.com/DarlysonGabriel/My-icons-for-XFCE-Linux.git
+cd My-icons-for-XFCE-Linux
 mkdir -p ~/.local/share/icons
-unzip gruvbox-mono-icon-theme-fixed.zip -d ~/.local/share/icons/
+cp -a gruvbox-mono-icon-theme-main ~/.local/share/icons/
 gtk-update-icon-cache -f -t ~/.local/share/icons/gruvbox-mono-icon-theme-main
 ```
 
 Em seguida, selecione **Gruvbox Mono** nas configurações de aparência/ícones do XFCE.
-
-> **Estado da publicação:** a documentação desta branch está preparada, mas o arquivo ZIP ainda precisa ser enviado para a raiz da branch para que o tema fique disponível diretamente pelo GitHub.
 
 ## Origem, créditos e licença
 
