@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" version="1.1" color="#d0d6de" style="color:#d0d6de">
-  <defs>
-    <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#d9e0e7; } .ColorScheme-Highlight { color:#778d95; } .ColorScheme-NeutralText { color:#ba9065; } .ColorScheme-PositiveText { color:#748a76; } .ColorScheme-NegativeText { color:#a27b74; }</style>
-  </defs>
-  <path class="ColorScheme-Text" d="m3 5v3.5c0 0.831 0.669 1.5 1.5 1.5h4c0.831 0 1.5-0.669 1.5-1.5v-3.5h-7zm9 0v3.5c0 0.831 0.669 1.5 1.5 1.5h4c0.831 0 1.5-0.669 1.5-1.5v-3.5h-7zm-9 9v3.5c0 0.831 0.669 1.5 1.5 1.5h4c0.831 0 1.5-0.669 1.5-1.5v-3.5h-7zm9 0v3.5c0 0.831 0.669 1.5 1.5 1.5h4c0.831 0 1.5-0.669 1.5-1.5v-3.5h-7z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="m4.5 3c-0.831 0-1.5 0.669-1.5 1.5v0.5h7v-0.5c0-0.831-0.669-1.5-1.5-1.5h-4zm9 0c-0.831 0-1.5 0.669-1.5 1.5v0.5h7v-0.5c0-0.831-0.669-1.5-1.5-1.5h-4zm-9 9c-0.831 0-1.5 0.669-1.5 1.5v0.5h7v-0.5c0-0.831-0.669-1.5-1.5-1.5h-4zm9 0c-0.831 0-1.5 0.669-1.5 1.5v0.5h7v-0.5c0-0.831-0.669-1.5-1.5-1.5h-4z" fill="currentColor" opacity=".3"/>
-</svg>
